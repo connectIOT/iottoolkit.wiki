@@ -6,6 +6,8 @@ http://iot-datamodels.blogspot.com/
 
 It provides a middleware layer for virtualization and integration of data from sensors, actuators, and other IoT devices and data sources. The main focus of IoT Toolkit is that it is model-driven, that is focused on resource modeling using collections semantic hyperlinks. 
 
+![IoT Toolkit Overview](http://vint.sogeti.com/wp-content/uploads/2014/05/3.png)
+
 http://www.slideshare.net/MichaelKoster/iot-toolkit-and-the-smart-object-api-architecture
 
 IoT Toolkit implements HTTP/REST, CoAP, and MQTT protocols and acts as a stateful bridge between these different protocols.
