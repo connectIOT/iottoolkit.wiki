@@ -8,7 +8,7 @@ It provides a middleware layer for virtualization and integration of data from s
 
 ![IoT Toolkit Overview](http://vint.sogeti.com/wp-content/uploads/2014/05/3.png)
 
-http://www.slideshare.net/MichaelKoster/iot-toolkit-and-the-smart-object-api-architecture
+http://www.slideshare.net/MichaelKoster/iot-toolkit-and-the-smart-object-api-architecture-for-interoperability-35019247
 
 IoT Toolkit implements HTTP/REST, CoAP, and MQTT protocols and acts as a stateful bridge between these different protocols.
 
