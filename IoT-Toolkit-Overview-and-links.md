@@ -26,4 +26,4 @@ http://www.slideshare.net/MichaelKoster/iot-toolkit-and-smart-object-api-tutoria
 The roadmap for IoT Toolkit includes integration of application software using Node-RED and web stack IDE features to enable developers to use IoT Toolkit from within composable modular event-driven application software. The SmartObject REST API provides a stateful component that connects seamlessly to the Node-RED event model. Also in the future is a simple GUI builder to create dashboards and onscreen control surfaces for Smart Objects. 
 
 http://www.slideshare.net/MichaelKoster/rest-ap-is-for-iot
-http://www.slideshare.net/MichaelKoster/opensourcestackforiot...
+http://www.slideshare.net/MichaelKoster/opensourcestackforiot-131017193902phpapp02-35018649
