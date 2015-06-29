@@ -4,6 +4,10 @@ IoT Toolkit is an open source reference implementation of the Smart Object API a
 
 http://iot-datamodels.blogspot.com/
 
+API Summary at:
+
+http://www.slideshare.net/michaeljohnkoster/iottoolkit-wot
+
 It provides a middleware layer for virtualization and integration of data from sensors, actuators, and other IoT devices and data sources. The main focus of IoT Toolkit is that it is model-driven, that is focused on resource modeling using collections semantic hyperlinks. 
 
 ![IoT Toolkit Overview](http://vint.sogeti.com/wp-content/uploads/2014/05/3.png)
