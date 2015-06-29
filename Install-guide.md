@@ -1,32 +1,22 @@
 **IoT Toolkit install guide (Linux)**
 
-Until setuptools are integrated into IoT Toolkit, it needs to be manually installed with dependencies. This is a quick reference guide for installing IoT TOolkit on a Linux platform.
+(make user)
+sudo adduser iot-toolkit
+sudo adduser iot-toolkit sudo
+su - iot-toolkit
 
-**Prerequisites:**
+sudo apt-get install git
+git clone https://github.com/connectIOT/iottoolkit
+sudo apt-get install python-virtualenv
+virtualenv --no-site-packages venv/
+source venv/bin/activate
+python setup.py develop
 
-Python 2.7 or later with isodate library
+(Then make a script to start up IoT Toolkit with some instance)
 
-Update Python to the latest version 
+#!/bin/bash
+source /home/iot-toolkit/iottoolkit/venv/bin/activate
+python /home/iot-toolkit/iottoolkit/examples/InstanceConstructor.py &
 
-Install Python setuptools:
-+ EasyInstall
-+ pip
-
-**rdflib installation:**
-
-pip install rdflib 
-should install isodate and other dependencies
-
-**rdflin plugins needed - can be installed from their github repositories:**
-
-+ rdf-json plugin
-sudo pip install git+git://github.com/RDFLib/rdflib-rdfjson
-
-+ json-ld plugin
-pip install git+git://github.com/RDFLib/rdflib-jsonld
-
-**Install IoT Toolkit:**
-
-Copy IoT Toolkit directory with core, examples, and modules subdirectories to your local directory of choice and set your pythonpath to include this directory. 
-
-The example demo script should start up an instance of IoT Toolkit and connect to the smartobjectservice.com MQTT broker.
+(and run it from rc.local)
+su -l iot-toolkit -s /bin/bash -c "/home/iot-toolkit/iottoolkit/startup.sh"
