@@ -14,7 +14,6 @@ python setup.py develop
 
 (Then make a script to start up IoT Toolkit with some instance)
 
-#!/bin/bash
 source /home/iot-toolkit/iottoolkit/venv/bin/activate
 python /home/iot-toolkit/iottoolkit/examples/InstanceConstructor.py &
 
